@@ -1,0 +1,1 @@
+var hro=(jQuery,{events_binden:function(){$(".mobiel-menu").on("click",(function(){console.log("klik"),$("#menu").fadeToggle(500,(function(){}))})),$("#print-images, .masonry-gallery, .container-image-gallery").Chocolat({imageSize:"default"})}});jQuery(document).ready((function(){hro.events_binden()}));
