@@ -265,14 +265,22 @@ body.green-main #menu {
     body.green-main #menu li.current-post-ancestor a:before,
     body.green-main #menu li.current-post-parent a:before,
     body.green-main #menu li.current-menu-parent a:before {
-      background: #0c6621; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.green-main #menu li.current-menu-item a,
       body.green-main #menu li.current-page-ancestor a,
       body.green-main #menu li.current-post-ancestor a,
       body.green-main #menu li.current-post-parent a,
       body.green-main #menu li.current-menu-parent a {
-        color: #119330; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.green-main #menu li.current-menu-item a:before,
+        body.green-main #menu li.current-page-ancestor a:before,
+        body.green-main #menu li.current-post-ancestor a:before,
+        body.green-main #menu li.current-post-parent a:before,
+        body.green-main #menu li.current-menu-parent a:before {
+          background: #0c6621;
+          height: 1px; } }
 body.green-main #ankeiler {
   background-color: #14aa37; }
 
@@ -307,14 +315,22 @@ body.green-light-main #menu {
     body.green-light-main #menu li.current-post-ancestor a:before,
     body.green-light-main #menu li.current-post-parent a:before,
     body.green-light-main #menu li.current-menu-parent a:before {
-      background: #a2bd3e; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.green-light-main #menu li.current-menu-item a,
       body.green-light-main #menu li.current-page-ancestor a,
       body.green-light-main #menu li.current-post-ancestor a,
       body.green-light-main #menu li.current-post-parent a,
       body.green-light-main #menu li.current-menu-parent a {
-        color: #b5cc63; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.green-light-main #menu li.current-menu-item a:before,
+        body.green-light-main #menu li.current-page-ancestor a:before,
+        body.green-light-main #menu li.current-post-ancestor a:before,
+        body.green-light-main #menu li.current-post-parent a:before,
+        body.green-light-main #menu li.current-menu-parent a:before {
+          background: #a2bd3e;
+          height: 1px; } }
 body.green-light-main #ankeiler {
   background-color: #bed276; }
 
@@ -356,7 +372,15 @@ body.pink-light-main #menu {
       body.pink-light-main #menu li.current-post-ancestor a,
       body.pink-light-main #menu li.current-post-parent a,
       body.pink-light-main #menu li.current-menu-parent a {
-        color: #e600e0; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.pink-light-main #menu li.current-menu-item a:before,
+        body.pink-light-main #menu li.current-page-ancestor a:before,
+        body.pink-light-main #menu li.current-post-ancestor a:before,
+        body.pink-light-main #menu li.current-post-parent a:before,
+        body.pink-light-main #menu li.current-menu-parent a:before {
+          background: #b300ae;
+          height: 1px; } }
 body.pink-light-main #ankeiler {
   background-color: #ff00f9; }
 
@@ -391,14 +415,22 @@ body.pink-dark-main #menu {
     body.pink-dark-main #menu li.current-post-ancestor a:before,
     body.pink-dark-main #menu li.current-post-parent a:before,
     body.pink-dark-main #menu li.current-menu-parent a:before {
-      background: #af3671; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.pink-dark-main #menu li.current-menu-item a,
       body.pink-dark-main #menu li.current-page-ancestor a,
       body.pink-dark-main #menu li.current-post-ancestor a,
       body.pink-dark-main #menu li.current-post-parent a,
       body.pink-dark-main #menu li.current-menu-parent a {
-        color: #c94e8a; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.pink-dark-main #menu li.current-menu-item a:before,
+        body.pink-dark-main #menu li.current-page-ancestor a:before,
+        body.pink-dark-main #menu li.current-post-ancestor a:before,
+        body.pink-dark-main #menu li.current-post-parent a:before,
+        body.pink-dark-main #menu li.current-menu-parent a:before {
+          background: #af3671;
+          height: 1px; } }
 body.pink-dark-main #ankeiler {
   background-color: #cf6297; }
 
@@ -433,14 +465,22 @@ body.pink-furious-main #menu {
     body.pink-furious-main #menu li.current-post-ancestor a:before,
     body.pink-furious-main #menu li.current-post-parent a:before,
     body.pink-furious-main #menu li.current-menu-parent a:before {
-      background: #050036; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.pink-furious-main #menu li.current-menu-item a,
       body.pink-furious-main #menu li.current-page-ancestor a,
       body.pink-furious-main #menu li.current-post-ancestor a,
       body.pink-furious-main #menu li.current-post-parent a,
       body.pink-furious-main #menu li.current-menu-parent a {
-        color: #090069; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.pink-furious-main #menu li.current-menu-item a:before,
+        body.pink-furious-main #menu li.current-page-ancestor a:before,
+        body.pink-furious-main #menu li.current-post-ancestor a:before,
+        body.pink-furious-main #menu li.current-post-parent a:before,
+        body.pink-furious-main #menu li.current-menu-parent a:before {
+          background: #050036;
+          height: 1px; } }
 body.pink-furious-main #ankeiler {
   background-color: #0b0082; }
 
@@ -475,14 +515,22 @@ body.purple-main #menu {
     body.purple-main #menu li.current-post-ancestor a:before,
     body.purple-main #menu li.current-post-parent a:before,
     body.purple-main #menu li.current-menu-parent a:before {
-      background: #694469; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.purple-main #menu li.current-menu-item a,
       body.purple-main #menu li.current-page-ancestor a,
       body.purple-main #menu li.current-post-ancestor a,
       body.purple-main #menu li.current-post-parent a,
       body.purple-main #menu li.current-menu-parent a {
-        color: #885888; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.purple-main #menu li.current-menu-item a:before,
+        body.purple-main #menu li.current-page-ancestor a:before,
+        body.purple-main #menu li.current-post-ancestor a:before,
+        body.purple-main #menu li.current-post-parent a:before,
+        body.purple-main #menu li.current-menu-parent a:before {
+          background: #694469;
+          height: 1px; } }
 body.purple-main #ankeiler {
   background-color: #986297; }
 
@@ -517,14 +565,22 @@ body.blue-dark-main #menu {
     body.blue-dark-main #menu li.current-post-ancestor a:before,
     body.blue-dark-main #menu li.current-post-parent a:before,
     body.blue-dark-main #menu li.current-menu-parent a:before {
-      background: #254070; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.blue-dark-main #menu li.current-menu-item a,
       body.blue-dark-main #menu li.current-page-ancestor a,
       body.blue-dark-main #menu li.current-post-ancestor a,
       body.blue-dark-main #menu li.current-post-parent a,
       body.blue-dark-main #menu li.current-menu-parent a {
-        color: #325597; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.blue-dark-main #menu li.current-menu-item a:before,
+        body.blue-dark-main #menu li.current-page-ancestor a:before,
+        body.blue-dark-main #menu li.current-post-ancestor a:before,
+        body.blue-dark-main #menu li.current-post-parent a:before,
+        body.blue-dark-main #menu li.current-menu-parent a:before {
+          background: #254070;
+          height: 1px; } }
 body.blue-dark-main #ankeiler {
   background-color: #3860aa; }
 
@@ -559,14 +615,22 @@ body.blue-light-main #menu {
     body.blue-light-main #menu li.current-post-ancestor a:before,
     body.blue-light-main #menu li.current-post-parent a:before,
     body.blue-light-main #menu li.current-menu-parent a:before {
-      background: #30b8ea; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.blue-light-main #menu li.current-menu-item a,
       body.blue-light-main #menu li.current-page-ancestor a,
       body.blue-light-main #menu li.current-post-ancestor a,
       body.blue-light-main #menu li.current-post-parent a,
       body.blue-light-main #menu li.current-menu-parent a {
-        color: #5ec8ef; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.blue-light-main #menu li.current-menu-item a:before,
+        body.blue-light-main #menu li.current-page-ancestor a:before,
+        body.blue-light-main #menu li.current-post-ancestor a:before,
+        body.blue-light-main #menu li.current-post-parent a:before,
+        body.blue-light-main #menu li.current-menu-parent a:before {
+          background: #30b8ea;
+          height: 1px; } }
 body.blue-light-main #ankeiler {
   background-color: #75d0f1; }
 
@@ -601,14 +665,22 @@ body.red-main #menu {
     body.red-main #menu li.current-post-ancestor a:before,
     body.red-main #menu li.current-post-parent a:before,
     body.red-main #menu li.current-menu-parent a:before {
-      background: #903400; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.red-main #menu li.current-menu-item a,
       body.red-main #menu li.current-page-ancestor a,
       body.red-main #menu li.current-post-ancestor a,
       body.red-main #menu li.current-post-parent a,
       body.red-main #menu li.current-menu-parent a {
-        color: #c34600; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.red-main #menu li.current-menu-item a:before,
+        body.red-main #menu li.current-page-ancestor a:before,
+        body.red-main #menu li.current-post-ancestor a:before,
+        body.red-main #menu li.current-post-parent a:before,
+        body.red-main #menu li.current-menu-parent a:before {
+          background: #903400;
+          height: 1px; } }
 body.red-main #ankeiler {
   background-color: #dc4f00; }
 
@@ -643,14 +715,22 @@ body.yellow-warm-main #menu {
     body.yellow-warm-main #menu li.current-post-ancestor a:before,
     body.yellow-warm-main #menu li.current-post-parent a:before,
     body.yellow-warm-main #menu li.current-menu-parent a:before {
-      background: #d19700; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.yellow-warm-main #menu li.current-menu-item a,
       body.yellow-warm-main #menu li.current-page-ancestor a,
       body.yellow-warm-main #menu li.current-post-ancestor a,
       body.yellow-warm-main #menu li.current-post-parent a,
       body.yellow-warm-main #menu li.current-menu-parent a {
-        color: #ffba05; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.yellow-warm-main #menu li.current-menu-item a:before,
+        body.yellow-warm-main #menu li.current-page-ancestor a:before,
+        body.yellow-warm-main #menu li.current-post-ancestor a:before,
+        body.yellow-warm-main #menu li.current-post-parent a:before,
+        body.yellow-warm-main #menu li.current-menu-parent a:before {
+          background: #d19700;
+          height: 1px; } }
 body.yellow-warm-main #ankeiler {
   background-color: #ffc11e; }
 
@@ -685,14 +765,22 @@ body.grey-main #menu {
     body.grey-main #menu li.current-post-ancestor a:before,
     body.grey-main #menu li.current-post-parent a:before,
     body.grey-main #menu li.current-menu-parent a:before {
-      background: black; }
+      background: #b300ae; }
     @media only screen and (max-width: 575px) {
       body.grey-main #menu li.current-menu-item a,
       body.grey-main #menu li.current-page-ancestor a,
       body.grey-main #menu li.current-post-ancestor a,
       body.grey-main #menu li.current-post-parent a,
       body.grey-main #menu li.current-menu-parent a {
-        color: #151515; } }
+        background-color: #ff00f9;
+        color: white; }
+        body.grey-main #menu li.current-menu-item a:before,
+        body.grey-main #menu li.current-page-ancestor a:before,
+        body.grey-main #menu li.current-post-ancestor a:before,
+        body.grey-main #menu li.current-post-parent a:before,
+        body.grey-main #menu li.current-menu-parent a:before {
+          background: black;
+          height: 1px; } }
 body.grey-main #ankeiler {
   background-color: #222; }
 
@@ -1106,12 +1194,13 @@ span.vimeo {
     width: calc( 0.5 * 1020px); }
     #ankeiler #ankeiler-text h1 {
       line-height: 125%;
-      margin: 1rem 0 2rem 0;
+      margin: -0.7rem 0 2rem 0;
       padding: 0;
       text-align: left; }
     #ankeiler #ankeiler-text a {
       color: white; }
     #ankeiler #ankeiler-text .post-category {
+      margin-bottom: 0.5rem;
       text-transform: uppercase; }
       #ankeiler #ankeiler-text .post-category a {
         text-decoration: none; }
@@ -1556,7 +1645,8 @@ span.vimeo {
   #menu > li {
     display: inline-block;
     list-style: none;
-    margin-left: -5px; }
+    margin-left: -5px;
+    padding: 0; }
     #menu > li > a {
       color: white;
       display: block;
@@ -1600,13 +1690,13 @@ span.vimeo {
   #menu li.current-post-ancestor a,
   #menu li.current-post-parent a,
   #menu li.current-menu-parent a {
-    color: white; }
+    color: white !important; }
     #menu li.current-menu-item a:before,
     #menu li.current-page-ancestor a:before,
     #menu li.current-post-ancestor a:before,
     #menu li.current-post-parent a:before,
     #menu li.current-menu-parent a:before {
-      background: #cceddc;
+      background-color: #ff00f9;
       transition-duration: 0.4s;
       transform: scale3d(1, 1, 1);
       transition-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
@@ -1702,8 +1792,7 @@ span.vimeo {
     .paging span:hover,
     .paging a:hover {
       background: white;
-      border-color: white;
-      color: #222; }
+      border-color: white; }
   .paging span.dots:hover,
   .paging span.extend:hover {
     background: transparent;
@@ -1729,8 +1818,10 @@ span.vimeo {
       margin: 0; }
       .paging ul {
         margin: 0 1rem; }
-      .paging a.vorige, .paging a.volgende {
-        margin: 1rem 0; } }
+        .paging ul li a.vorige, .paging ul li a.volgende {
+          background-color: none !important;
+          font-weight: bold;
+          margin: 0; } }
 /**
  * SEARCH
  * ---------------------------------------------------------------------------
@@ -2081,7 +2172,7 @@ body.dark .popover {
         grid-area: excerpt; }
         #archive div.item > a .container-txt h2,
         #archive div.newsitem > a .container-txt h2 {
-          margin-top: -0.6rem; }
+          margin-top: -0.25rem; }
     #archive div.item .container-tags,
     #archive div.newsitem .container-tags {
       grid-area: tags;
@@ -2099,7 +2190,7 @@ body.dark .popover {
 **/
 .footer {
   align-self: end;
-  background-color: #222;
+  background-color: rgba(34, 34, 34, 0.85);
   display: grid;
   grid-area: footer;
   grid-template-columns: 1fr minmax(220px, 1020px) 1fr;
@@ -2702,7 +2793,6 @@ div#print-images {
   #container-logo,
   #container-profiel {
     display: none; }
-  /* === footer === */
   /* === navigatie === */
   .mobiel-menu {
     background-color: #ccc;
@@ -2738,12 +2828,12 @@ div#print-images {
         top: 0;
         display: none; }
       #container-menu #menu li.current-menu-item {
-        color: #4a6e8d;
+        color: #ff00f9;
         background-color: white; }
         #container-menu #menu li.current-menu-item:before {
           display: block; }
         #container-menu #menu li.current-menu-item a {
-          color: #00a551; }
+          color: #ff00f9; }
   /* === algemeen === */
   #content {
     max-width: 100%;
