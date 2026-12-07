@@ -1195,7 +1195,7 @@ span.vimeo {
     #ankeiler #ankeiler-text h1 {
       font-family: "MadimiOne Regular", "FacultyGlyphic Regular", sans-serif;
       line-height: 125%;
-      margin: -0.7rem 0 2rem 0;
+      margin: -1.125rem 0 2rem 0;
       padding: 0;
       text-align: left; }
     #ankeiler #ankeiler-text a {
@@ -1262,19 +1262,20 @@ span.vimeo {
           display: none; }
       #ankeiler #ankeiler-text {
         padding: 1rem; } }
-  #ankeiler.print h1 {
-    font-family: "MadimiOne Regular", "FacultyGlyphic Regular", sans-serif; }
-  #ankeiler.print .kenmerken {
+  #ankeiler.print #ankeiler-text h1 {
+    font-family: "MadimiOne Regular", "FacultyGlyphic Regular", sans-serif;
+    margin-top: -0.625rem; }
+  #ankeiler.print #ankeiler-text .kenmerken {
     border-collapse: collapse; }
-    #ankeiler.print .kenmerken tr {
+    #ankeiler.print #ankeiler-text .kenmerken tr {
       border-bottom: 1px dotted #999; }
-      #ankeiler.print .kenmerken tr:last-child {
+      #ankeiler.print #ankeiler-text .kenmerken tr:last-child {
         border-bottom: none; }
-    #ankeiler.print .kenmerken td {
+    #ankeiler.print #ankeiler-text .kenmerken td {
       padding: 1rem 0; }
-      #ankeiler.print .kenmerken td.label {
+      #ankeiler.print #ankeiler-text .kenmerken td.label {
         width: 33.3%; }
-      #ankeiler.print .kenmerken td.val {
+      #ankeiler.print #ankeiler-text .kenmerken td.val {
         width: 66.7%; }
 
 /**
@@ -1327,7 +1328,7 @@ span.vimeo {
   color: white;
   font-size: 21px;
   border-radius: 0.25rem;
-  margin: 2rem auto 0 auto;
+  margin: 1rem auto 0 auto;
   padding: 1rem 2rem;
   text-decoration: none; }
   .btn-cta:hover {
@@ -2499,6 +2500,8 @@ body.dark .popover {
     margin-bottom: 1rem; }
   .container-home #post-content a:hover {
     color: #ff00f9; }
+  .container-home #post-content .wp-block-paragraph:last-of-type {
+    margin: 0; }
   .container-home #post-aside h1 {
     margin: -0.5rem 0 0 0;
     padding: 0 0 1rem 2rem;
