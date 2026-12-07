@@ -1193,6 +1193,7 @@ span.vimeo {
     padding-left: 1rem;
     width: calc( 0.5 * 1020px); }
     #ankeiler #ankeiler-text h1 {
+      font-family: "MadimiOne Regular", "FacultyGlyphic Regular", sans-serif;
       line-height: 125%;
       margin: -0.7rem 0 2rem 0;
       padding: 0;
