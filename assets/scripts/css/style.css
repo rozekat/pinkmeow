@@ -1201,7 +1201,7 @@ span.vimeo {
     #ankeiler #ankeiler-text a {
       color: white; }
     #ankeiler #ankeiler-text .post-category {
-      margin-bottom: 0.5rem;
+      margin-bottom: 2rem;
       text-transform: uppercase; }
       #ankeiler #ankeiler-text .post-category a {
         text-decoration: none; }
@@ -1209,7 +1209,7 @@ span.vimeo {
           text-decoration: underline; }
     #ankeiler #ankeiler-text .container-tags {
       padding-top: 1rem;
-      text-align: center; }
+      text-align: left; }
       #ankeiler #ankeiler-text .container-tags a {
         background-color: #eee;
         border: 1px solid #eee;
@@ -1261,7 +1261,12 @@ span.vimeo {
         #ankeiler #ankeiler-text .caption {
           display: none; }
       #ankeiler #ankeiler-text {
-        padding: 1rem; } }
+        padding: 1rem; }
+        #ankeiler #ankeiler-text h1 {
+          margin-top: 1rem; }
+        #ankeiler #ankeiler-text .container-tags {
+          margin: 0;
+          text-align: center; } }
   #ankeiler.print #ankeiler-text h1 {
     font-family: "MadimiOne Regular", "FacultyGlyphic Regular", sans-serif;
     margin-top: -0.625rem; }
@@ -1277,7 +1282,9 @@ span.vimeo {
         width: 33.3%; }
       #ankeiler.print #ankeiler-text .kenmerken td.val {
         width: 66.7%; }
-
+  @media only screen and (max-width: 799px) {
+    #ankeiler.print #ankeiler-text h1 {
+      margin-top: 1rem; } }
 /**
  * Author
  * ---------------------------------------------------------------------------
@@ -1502,8 +1509,10 @@ span.vimeo {
   .wp-block-image figure.alignright {
     max-width: 40%; }
   .wp-block-image figcaption {
+    border-bottom: 1px dotted #eee;
     font-size: .9rem;
-    font-style: italic; }
+    font-style: italic;
+    padding: 1rem; }
 
 .wp-block-group.block-reuse-passivist {
   background-color: #fbfbfb;
@@ -2175,10 +2184,15 @@ body.dark .popover {
         #archive div.item > a .container-txt h2,
         #archive div.newsitem > a .container-txt h2 {
           margin-top: -0.25rem; }
+    #archive div.item h2,
+    #archive div.newsitem h2 {
+      font-family: "MadimiOne Regular", "FacultyGlyphic Regular", sans-serif; }
     #archive div.item .container-tags,
     #archive div.newsitem .container-tags {
       grid-area: tags;
       margin: 1rem 0 0 0; }
+  #archive.prints a:hover h2 {
+    color: #ff00f9; }
   #archive.prints h2 {
     font-family: "MadimiOne Regular", "FacultyGlyphic Regular", sans-serif; }
 
