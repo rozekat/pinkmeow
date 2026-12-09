@@ -2156,6 +2156,9 @@ body.dark .popover {
       grid-template-areas: "img excerpt";
       grid-template-columns: minmax(150px, 250px) 1fr;
       text-decoration: none; }
+      #archive div.item > a:hover h2,
+      #archive div.newsitem > a:hover h2 {
+        color: #ff00f9; }
       @media only screen and (max-width: 575px) {
         #archive div.item > a,
         #archive div.newsitem > a {
@@ -2436,6 +2439,10 @@ body.dark .popover {
     .container-post #post-content .wp-block-image {
       margin-left: calc( -1 * calc( 3 * 2rem));
       width: calc( calc( 3 * 2rem) + 100%); }
+      @media only screen and (max-width: 575px) {
+        .container-post #post-content .wp-block-image {
+          margin-left: 0;
+          width: 100%; } }
   .container-post #post-aside {
     border-left: 1px solid #fbfbfb;
     grid-area: post-aside; }
