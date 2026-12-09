@@ -2194,9 +2194,26 @@ body.dark .popover {
     #archive div.newsitem .container-tags {
       grid-area: tags;
       margin: 1rem 0 0 0; }
-  #archive.prints a:hover h2 {
+  #archive.prints div.item > a:hover h2 {
     color: #ff00f9; }
-  #archive.prints h2 {
+  #archive.prints div.item > a .container-img {
+    border-radius: 0.25rem;
+    background-color: transparent;
+    border: none;
+    grid-area: img;
+    padding: 0; }
+    #archive.prints div.item > a .container-img img {
+      border-radius: 0.25rem;
+      height: 100%;
+      max-height: 200px;
+      -o-object-fit: cover;
+         object-fit: cover;
+      -o-object-position: center center;
+         object-position: center center;
+      width: 100%; }
+  #archive.prints div.item > a .container-txt p:last-of-type {
+    margin: 0; }
+  #archive.prints div.item > a h2 {
     font-family: "MadimiOne Regular", "FacultyGlyphic Regular", sans-serif; }
 
 /**
