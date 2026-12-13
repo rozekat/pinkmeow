@@ -2158,9 +2158,22 @@ body.dark .popover {
       @media only screen and (max-width: 575px) {
         #archive div.item > a,
         #archive div.newsitem > a {
-          grid-template-areas: "img" "excerpt";
-          grid-template-columns: 1fr;
-          grid-template-rows: auto auto; } }
+          grid-template-areas: "img excerpt";
+          grid-template-columns: 150px 1fr;
+          grid-template-rows: auto; }
+          #archive div.item > a .container-txt h2,
+          #archive div.newsitem > a .container-txt h2 {
+            font-size: 1.5rem; }
+          #archive div.item > a .container-txt p,
+          #archive div.newsitem > a .container-txt p {
+            display: none; }
+            #archive div.item > a .container-txt p:first-of-type,
+            #archive div.newsitem > a .container-txt p:first-of-type {
+              overflow: hidden;
+              display: -webkit-box;
+              -webkit-line-clamp: 4;
+              line-clamp: 4;
+              -webkit-box-orient: vertical; } }
       #archive div.item > a .container-img,
       #archive div.newsitem > a .container-img {
         background-color: transparent;
